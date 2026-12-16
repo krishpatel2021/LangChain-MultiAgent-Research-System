@@ -1,4 +1,4 @@
-from src.tools.tools import web_search
+from src.pipeline.pipeline import run_research_pipeline
 
-output = web_search("best phone under 40000 and all detail of that phone")
-print(output)
+topic = "best phone under 50000 and also is s25 fe is good choice"
+run_research_pipeline(topic)

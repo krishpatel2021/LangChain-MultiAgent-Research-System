@@ -4,11 +4,10 @@ from dotenv import load_dotenv
 import os
 from tavily import TavilyClient
 from rich import print
-from bs4 import Beautifulsoup
+from bs4 import BeautifulSoup
 from readability import Document
 import trafilatura
 import re
-  
 
 load_dotenv()
 
